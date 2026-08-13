@@ -64,13 +64,6 @@ fn main() -> Result<(), Whatever> {
         })
         .separator()
         .item("warden.quit", "Quit", |context| context.exit())
-        .context_item("warden.context.hide", "Hide Warden", |context| {
-            context.hide_window(1);
-        })
-        .context_separator()
-        .context_item("warden.context.quit", "Quit Warden", |context| {
-            context.exit();
-        })
         .hide_window_on_close(1);
     HostBuilder::new()
         .app_directory_config(warden_desktop::app_directory_config())
