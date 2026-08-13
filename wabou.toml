@@ -1,0 +1,11 @@
+[package]
+product-name = "Warden Desktop"
+identifier = "dev.wabou.warden"
+description = "A small native desktop client for Bitwarden-compatible vaults."
+authors = ["SunDoge"]
+copyright = "Copyright © 2026 SunDoge"
+license-file = "LICENSE"
+formats = ["deb"]
+
+[build]
+out-dir = "dist/resources"
